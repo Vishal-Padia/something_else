@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+jinja2
+requests
+pillow
+pytesseract
+opencv-python
+numpy
+matplotlib
+scipy
+reportlab
+qrcode
+pymupdf
